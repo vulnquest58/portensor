@@ -58,17 +58,18 @@ Known 1.0.0 limitations:
 
 ## Quick start
 
-Download the latest binary from the
+Download the latest release archive from the
 [v1.0.0 release page](https://github.com/vulnquest58/portensor/releases/tag/v1.0.0),
-then run a safe localhost scan:
+extract it, then run a safe localhost scan:
 
 ```bash
 # Linux / WSL2
-chmod +x portensor-linux
-./portensor-linux scan --target 127.0.0.1 --top-ports 100
+tar -xzf portensor-1.0.0-linux-x86_64.tar.gz
+./bin/portensor scan --target 127.0.0.1 --top-ports 100
 
-# Windows
-.\portensor.exe scan --target 127.0.0.1 --top-ports 100
+# Windows PowerShell
+Expand-Archive portensor-1.0.0-windows-x86_64.zip -DestinationPath portensor
+.\portensor\bin\portensor.exe scan --target 127.0.0.1 --top-ports 100
 ```
 
 Raw SYN, ACK, and active OS fingerprinting require elevated or raw-socket
