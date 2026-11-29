@@ -24,7 +24,7 @@ You do not need to write Rust to make a meaningful contribution.
 
 If you are unsure where to begin, open a
 [discussion](https://github.com/vulnquest58/portensor/discussions) or comment on
-the [contributor welcome issue](https://github.com/vulnquest58/portensor/issues).
+the [contributor welcome issue](https://github.com/vulnquest58/portensor/issues/1).
 
 ## Before you start
 

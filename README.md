@@ -1985,6 +1985,8 @@ Portensor is actively looking for contributors and independent testers.
   or the [full issue list](https://github.com/vulnquest58/portensor/issues).
 - Join [GitHub Discussions](https://github.com/vulnquest58/portensor/discussions)
   for questions, workflows, and design proposals.
+- Read the [v1.0.0 community announcement](https://github.com/vulnquest58/portensor/discussions/8)
+  and add your workflow or validation report.
 - Report suspected vulnerabilities through
   [private advisory reporting](https://github.com/vulnquest58/portensor/security/advisories/new),
   not a public issue.
