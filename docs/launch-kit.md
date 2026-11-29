@@ -7,6 +7,23 @@ social platforms, forums, and local communities.
 Use the canonical links below, adapt the drafts to the audience, and follow each
 community's rules. Do not post the same text everywhere without context.
 
+The first GitHub announcement is live at
+https://github.com/vulnquest58/portensor/discussions/8.
+
+## Project facts
+
+| Field | Value |
+| :--- | :--- |
+| Project | Portensor |
+| Version | 1.0.0 |
+| Release date | 2026-11-27 |
+| License | MIT |
+| Language | Rust |
+| Platforms | Linux glibc, Linux static-musl, Windows x86_64, WSL2 |
+| Repository | https://github.com/vulnquest58/portensor |
+| Release | https://github.com/vulnquest58/portensor/releases/tag/v1.0.0 |
+| Status | Risk-accepted release; P4 not closed; independent OT/ICS assessment pending |
+
 ## Canonical links
 
 | Asset | URL |
@@ -320,6 +337,22 @@ Also:
 | Dev.to / Hashnode | Tutorial or benchmark | Include commands, evidence, and a clear limitations section. |
 | Discords / Matrix | Community share | Ask permission, follow channel rules, and avoid repeated posting. |
 | Meetups / conferences | Live demo | Use localhost or an isolated lab; never scan a venue network. |
+
+## Where to submit
+
+These links are starting points, not an instruction to post everywhere. Read the
+rules, disclose your affiliation, and skip communities where self-promotion is
+not allowed.
+
+| Platform | Submission link | Suggested angle |
+| :--- | :--- | :--- |
+| Hacker News | https://news.ycombinator.com/submit | Show HN, technical problem first |
+| Reddit r/netsec | https://www.reddit.com/r/netsec/submit | Tool release with evidence and limitations |
+| Reddit r/rust | https://www.reddit.com/r/rust/submit | Architecture, raw sockets, WASM, testing |
+| Reddit r/cybersecurity | https://www.reddit.com/r/cybersecurity/submit | Accuracy, false positives, authorized lab use |
+| Lobsters | https://lobste.rs/stories/new | Technical writeup or benchmark |
+| Dev.to | https://dev.to/new | Tutorial or benchmark with commands |
+| Hashnode | https://hashnode.com/ | Tutorial or architecture post |
 
 ## Launch checklist
 
