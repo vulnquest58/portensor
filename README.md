@@ -133,8 +133,8 @@ details and lab reproduction, see
 | `bin/portensor` | Linux (x86_64 musl) | Fully static standalone binary, runs anywhere (including Alpine / scratch) |
 | `bin/portensor.exe` | Windows (x86_64) | Native Windows executable (connect/UDP engine plus Npcap-backed IPv4 raw SYN/ACK) |
 
-Source builds produce `portensor-linux`, `portensor-static-musl`, and
-`portensor.exe` in the repository root or `target/` directory.
+Each archive also includes the man pages, README, CHANGELOG, LICENSE, and the
+official baseline probe pack.
 
 Raw IPv4 SYN and ACK discovery works on Linux/WSL2 with `CAP_NET_RAW` and on
 Windows with [Npcap](https://npcap.com/) installed and the scanner run as
