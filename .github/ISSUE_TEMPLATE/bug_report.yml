@@ -1,0 +1,80 @@
+name: Bug report
+description: Report a reproducible defect in Portensor.
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Remove secrets, private keys,
+        customer data, and third-party target details before submitting.
+
+        For suspected security vulnerabilities, use
+        [private vulnerability reporting](https://github.com/vulnquest58/portensor/security/advisories/new)
+        instead of a public issue.
+  - type: input
+    id: version
+    attributes:
+      label: Portensor version
+      description: Output of `portensor --version`.
+      placeholder: portensor 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Linux x86_64 (glibc)
+        - Linux x86_64 (static musl)
+        - Windows x86_64
+        - WSL2
+        - Built from source
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: install
+    attributes:
+      label: Install method
+      description: GitHub release archive, source build, package manager, container, or another method.
+      placeholder: GitHub release v1.0.0, Linux static-musl
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and configuration
+      description: The smallest command, config, probe pack, or script that reproduces the issue. Redact secrets and third-party targets.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output or logs
+      description: Include JSON, stderr, or `--log-level debug` output when useful. Redact sensitive data.
+      render: shell
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I searched existing issues and discussions before opening this report.
+          required: true
+        - label: I removed secrets, credentials, private keys, and third-party target details.
+          required: true
+        - label: I was authorized to run the command that produced this report.
+          required: true

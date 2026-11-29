@@ -7,8 +7,8 @@ misused; only scan systems you own or have explicit written permission to test.
 
 | Version | Supported |
 |---:|---|
-| 0.7.x | Yes |
-| 0.6.x and older | No |
+| 1.0.x | Yes |
+| 0.7.x and older | No |
 
 Security fixes are issued on the latest supported minor release. Pre-release,
 forked, or locally modified builds are not supported. Versioning, deprecation,

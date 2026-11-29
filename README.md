@@ -4,6 +4,8 @@
 [![Version](https://img.shields.io/badge/version-v1.0.0-blue.svg)](Cargo.toml)
 [![Rust](https://img.shields.io/badge/rust-1.99.1%20pinned-orange.svg)](rust-toolchain.toml)
 [![Platforms](https://img.shields.io/badge/platforms-Linux%20%7C%20Windows%20%7C%20Static%20musl-informational.svg)](#cross-platform-binaries)
+[![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Discussions](https://img.shields.io/badge/community-discussions-blue.svg)](https://github.com/vulnquest58/portensor/discussions)
 [![Author](https://img.shields.io/badge/author-vulnquest58-blueviolet.svg)](https://github.com/vulnquest58)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -13,6 +15,13 @@ Maintained by **vulnquest58** ([@vulnquest58](https://github.com/vulnquest58)).
 **Status: Portensor v1.0.0 - risk-accepted; P4 not closed. Not independently assessed for OT/ICS environments.** High-speed scanners without evidence-based verification produce thousands of false positives when encountering real-world enterprise defenses (TCP tarpits, SYN-proxies, and middlebox drop rules). `portensor` solves this with a two-phase architecture: high-speed raw SYN discovery combined with rigorous semantic handshake verification, banner grabbing, passive TCP/IP stack fingerprinting, and offensive operations features for bug bounty hunters (Scope Guard boundary enforcement, CISA KEV and EPSS prioritization, real-time unbuffered JSONL streaming, IPv6 Neighbor Discovery, and the v0.6.0 cross-language script plugin engine — sidecar and sandboxed WASM plugins, a local pack library, and a digest-verified remote marketplace).
 
 Includes guided interactive setup, diagnostic `doctor`, multiple UI themes (including high-contrast `cyber`), real-time streaming results table, and speed-optimized discovery modes (`--discover-only`, `--top-ports-first`).
+
+> **Contributors welcome.** Portensor is looking for Rust developers, network
+> and security researchers, technical writers, probe and script authors, and
+> independent testers. Read [CONTRIBUTING.md](CONTRIBUTING.md), browse
+> [good first issues](https://github.com/vulnquest58/portensor/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22),
+> or join the [community discussions](https://github.com/vulnquest58/portensor/discussions).
+> If Portensor is useful, star the repository and share it with your team.
 
 ## Release status and limitations
 
@@ -46,6 +55,25 @@ Known 1.0.0 limitations:
   claimed for Chocolatey, AUR, Docker Hub, or any other unconfirmed registry.
 
 ---
+
+## Quick start
+
+Download the latest binary from the
+[v1.0.0 release page](https://github.com/vulnquest58/portensor/releases/tag/v1.0.0),
+then run a safe localhost scan:
+
+```bash
+# Linux / WSL2
+chmod +x portensor-linux
+./portensor-linux scan --target 127.0.0.1 --top-ports 100
+
+# Windows
+.\portensor.exe scan --target 127.0.0.1 --top-ports 100
+```
+
+Raw SYN, ACK, and active OS fingerprinting require elevated or raw-socket
+privileges. See [Cross-Platform Binaries](#cross-platform-binaries) for platform
+details. Only scan systems you own or have written authorization to test.
 
 ## What Makes Portensor Different
 
@@ -359,11 +387,8 @@ cycle results, environment caveats, and repro instructions live in
 - Optional release checks: `actionlint`, `cargo-audit`, and `cargo-deny` for
   `make release-check`.
 
-On this machine Rust lives in WSL2, not Windows:
-
-```bash
-wsl -e bash -lc 'source "$HOME/.cargo/env"; rustc --version'
-```
+The pinned toolchain is installed automatically by `rustup`. Run the commands
+below from the repository root.
 
 ## Build and test
 
@@ -1832,6 +1857,11 @@ environment-specific gates and are called out in the release notes.
 ## Layout
 
 ```text
+CONTRIBUTING.md             contributor setup, PR expectations, and high-impact areas
+CODE_OF_CONDUCT.md          community standards and enforcement
+.github/ISSUE_TEMPLATE/     bug and feature issue forms
+.github/PULL_REQUEST_TEMPLATE.md pull request checklist
+docs/launch-kit.md          community launch copy and promotion checklist
 src/cli.rs                  command-line surface and resolved settings
 src/config.rs               TOML loading, profiles, state filters
 src/theme.rs                dark/light/hacker/minimal palettes and table presets
@@ -1945,10 +1975,32 @@ docs/phase8-ux-gate.md      Phase 8 UX checkpoint evidence
 docs/phase9-features.md     Phase 9 feature gate and live validations
 ```
 
+## Contributing and community
+
+Portensor is actively looking for contributors and independent testers.
+
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, pull request
+  expectations, and high-impact areas.
+- Browse [good first issues](https://github.com/vulnquest58/portensor/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+  or the [full issue list](https://github.com/vulnquest58/portensor/issues).
+- Join [GitHub Discussions](https://github.com/vulnquest58/portensor/discussions)
+  for questions, workflows, and design proposals.
+- Report suspected vulnerabilities through
+  [private advisory reporting](https://github.com/vulnquest58/portensor/security/advisories/new),
+  not a public issue.
+- If Portensor is useful, **star the repository** and share it with your team.
+  The [community launch kit](docs/launch-kit.md) has ready-to-post copy for
+  communities and social platforms.
+
+Contributions are credited in release notes. There is no CLA; contributions are
+accepted under the repository's MIT license.
+
 ## Author & Maintainer
 
 - **Author & Project Lead:** vulnquest58 ([@vulnquest58](https://github.com/vulnquest58))
 - **GitHub Repository:** [https://github.com/vulnquest58/portensor](https://github.com/vulnquest58/portensor)
+- **Community:** [GitHub Discussions](https://github.com/vulnquest58/portensor/discussions)
+- **Contributing:** [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## Legal and ethical use
 

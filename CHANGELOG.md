@@ -2,6 +2,19 @@
 
 All notable changes to portensor are documented here.
 
+## [Unreleased]
+
+### Added
+
+- Contributor guide, code of conduct, issue forms, pull request template, and a
+  community launch kit.
+- README quick start and contributor call-to-action.
+- GitHub Discussions and good-first-issue entry points for new contributors.
+
+### Changed
+
+- Clarified the supported-version table for the 1.0.x line.
+
 ## [1.0.0] - 2026-11-27
 
 ### Portensor 1.0.0 - risk-accepted release

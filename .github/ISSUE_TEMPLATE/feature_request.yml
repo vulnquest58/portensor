@@ -1,0 +1,64 @@
+name: Feature request
+description: Suggest a capability, integration, or improvement.
+title: "[feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem first, then the smallest change that would solve it.
+        For open-ended ideas, a
+        [discussion](https://github.com/vulnquest58/portensor/discussions)
+        may be a better fit.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to accomplish, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the CLI, output, configuration, or workflow you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Existing flags, workarounds, or other tools you tried.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - CLI and UX
+        - Discovery and accuracy
+        - Service detection
+        - TLS inspection
+        - OS fingerprinting
+        - Probe packs
+        - Script plugins
+        - Output formats
+        - Distributed scanning
+        - Packaging and installation
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: contribution
+    attributes:
+      label: Willingness to contribute
+      description: Optional. Say whether you can help with a design, implementation, tests, documentation, or independent validation.
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I searched existing issues and discussions for a similar request.
+          required: true
+        - label: This request is for authorized testing and does not require unsafe default behavior.
+          required: true
