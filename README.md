@@ -1979,6 +1979,7 @@ docs/phase9-features.md     Phase 9 feature gate and live validations
 
 Portensor is actively looking for contributors and independent testers.
 
+- Start with the pinned [contributor welcome issue](https://github.com/vulnquest58/portensor/issues/1).
 - Read [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, pull request
   expectations, and high-impact areas.
 - Browse [good first issues](https://github.com/vulnquest58/portensor/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)

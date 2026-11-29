@@ -14,6 +14,7 @@ community's rules. Do not post the same text everywhere without context.
 | Repository | https://github.com/vulnquest58/portensor |
 | v1.0.0 release | https://github.com/vulnquest58/portensor/releases/tag/v1.0.0 |
 | Contributing guide | https://github.com/vulnquest58/portensor/blob/main/CONTRIBUTING.md |
+| Launch discussion | https://github.com/vulnquest58/portensor/discussions/8 |
 | Discussions | https://github.com/vulnquest58/portensor/discussions |
 | Good first issues | https://github.com/vulnquest58/portensor/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22 |
 | Benchmark evidence | https://github.com/vulnquest58/portensor/blob/main/docs/benchmark-validation.md |
